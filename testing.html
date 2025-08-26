@@ -1,0 +1,1006 @@
+!DOCTYPE html
+html lang=en
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    titleION Egypt - High-Value Offshoring & Innovation Hubtitle
+    link rel=stylesheet href=httpscdnjs.cloudflare.comajaxlibsfont-awesome6.4.0cssall.min.css
+    style
+         {
+            margin 0;
+            padding 0;
+            box-sizing border-box;
+            font-family 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color #f8fafc;
+            color #1e293b;
+            line-height 1.6;
+        }
+        
+        .container {
+            max-width 1200px;
+            margin 0 auto;
+            padding 0 20px;
+        }
+        
+         Events Ribbon 
+        .events-ribbon {
+            background linear-gradient(90deg, #0E4D92 0%, #E7B10A 50%, #0E4D92 100%);
+            background-size 200% auto;
+            animation gradientShift 8s ease infinite;
+            padding 10px 0;
+            color white;
+            font-size 0.9rem;
+            font-weight 500;
+            overflow hidden;
+        }
+        
+        .ribbon-content {
+            display flex;
+            align-items center;
+            justify-content center;
+            white-space nowrap;
+            animation marquee 30s linear infinite;
+        }
+        
+        .ribbon-content span {
+            margin 0 20px;
+        }
+        
+        .ribbon-dot {
+            display inline-block;
+            width 6px;
+            height 6px;
+            background white;
+            border-radius 50%;
+            margin-right 10px;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position 0% center; }
+            50% { background-position 100% center; }
+            100% { background-position 0% center; }
+        }
+        
+        @keyframes marquee {
+            0% { transform translateX(100%); }
+            100% { transform translateX(-100%); }
+        }
+        
+         Header Styles 
+        header {
+            background rgba(255, 255, 255, 0.95);
+            box-shadow 0 2px 10px rgba(0, 0, 0, 0.1);
+            position sticky;
+            top 0;
+            z-index 1000;
+        }
+        
+        .nav {
+            display flex;
+            justify-content space-between;
+            align-items center;
+            padding 15px 0;
+        }
+        
+        .logo {
+            display flex;
+            align-items center;
+            text-decoration none;
+            color #0e4d92;
+            font-weight 700;
+            font-size 1.5rem;
+        }
+        
+        .logo img {
+            height 40px;
+            margin-right 10px;
+        }
+        
+        nav ul {
+            display flex;
+            list-style none;
+            gap 25px;
+        }
+        
+        nav a {
+            text-decoration none;
+            color #1e293b;
+            font-weight 500;
+            transition color 0.3s;
+        }
+        
+        nav ahover {
+            color #0e4d92;
+        }
+        
+        .cta {
+            background #0e4d92;
+            color white;
+            padding 10px 20px;
+            border-radius 30px;
+            text-decoration none;
+            font-weight 600;
+            transition background 0.3s;
+        }
+        
+        .ctahover {
+            background #0a3a6e;
+        }
+        
+         Hero Section 
+        .hero {
+            padding 120px 0 80px;
+            text-align center;
+            background linear-gradient(135deg, #f0f7ff 0%, #e0efff 100%);
+        }
+        
+        .hero h1 {
+            font-size 3.5rem;
+            font-weight 800;
+            color #0e4d92;
+            margin-bottom 20px;
+            line-height 1.2;
+        }
+        
+        .hero p {
+            font-size 1.3rem;
+            color #475569;
+            max-width 700px;
+            margin 0 auto 40px;
+        }
+        
+         Video Carousel Section 
+        .video-carousel-section {
+            padding 80px 0;
+            background white;
+        }
+        
+        .carousel-container {
+            display grid;
+            grid-template-columns 1fr 1fr;
+            gap 50px;
+            align-items center;
+        }
+        
+        .video-player {
+            border-radius 12px;
+            overflow hidden;
+            box-shadow 0 15px 40px rgba(14, 77, 146, 0.2);
+            position relative;
+        }
+        
+        .video-player iframe {
+            width 100%;
+            height 315px;
+            border none;
+            display block;
+        }
+        
+        .carousel-content {
+            padding 20px;
+        }
+        
+        .carousel-content h3 {
+            font-size 1.8rem;
+            color #0e4d92;
+            margin-bottom 20px;
+            font-weight 700;
+            transition opacity 0.5s ease;
+        }
+        
+        .carousel-content p {
+            color #475569;
+            margin-bottom 25px;
+            font-size 1.1rem;
+            line-height 1.7;
+            transition opacity 0.5s ease;
+        }
+        
+        .carousel-ctas {
+            display flex;
+            flex-wrap wrap;
+            gap 15px;
+            margin-top 30px;
+        }
+        
+        .carousel-btn {
+            display inline-flex;
+            align-items center;
+            padding 12px 25px;
+            background #0e4d92;
+            color white;
+            text-decoration none;
+            border-radius 6px;
+            font-weight 600;
+            transition all 0.3s ease;
+        }
+        
+        .carousel-btnhover {
+            background #0a3a6e;
+            transform translateY(-2px);
+        }
+        
+        .carousel-btn.outline {
+            background transparent;
+            border 2px solid #0e4d92;
+            color #0e4d92;
+        }
+        
+        .carousel-btn.outlinehover {
+            background #f0f7ff;
+        }
+        
+        .carousel-btn i {
+            margin-right 8px;
+        }
+        
+        .carousel-controls {
+            display flex;
+            justify-content center;
+            gap 15px;
+            margin-top 30px;
+        }
+        
+        .control-btn {
+            width 45px;
+            height 45px;
+            border-radius 50%;
+            background #f0f7ff;
+            border 2px solid #0e4d92;
+            color #0e4d92;
+            cursor pointer;
+            display flex;
+            align-items center;
+            justify-content center;
+            transition all 0.3s ease;
+        }
+        
+        .control-btnhover {
+            background #0e4d92;
+            color white;
+        }
+        
+        .carousel-indicators {
+            display flex;
+            justify-content center;
+            gap 10px;
+            margin-top 20px;
+        }
+        
+        .indicator {
+            width 12px;
+            height 12px;
+            border-radius 50%;
+            background #cbd5e1;
+            cursor pointer;
+            transition background 0.3s ease;
+        }
+        
+        .indicator.active {
+            background #0e4d92;
+            transform scale(1.2);
+        }
+        
+         Why Egypt Section 
+        .why-egypt {
+            padding 80px 0;
+            background linear-gradient(135deg, #f0f7ff 0%, #e0efff 100%);
+        }
+        
+        .section-header {
+            text-align center;
+            margin-bottom 50px;
+        }
+        
+        .section-title {
+            font-size 2.5rem;
+            font-weight 800;
+            color #0e4d92;
+            margin-bottom 15px;
+        }
+        
+        .section-subtitle {
+            font-size 1.2rem;
+            color #475569;
+            max-width 800px;
+            margin 0 auto;
+        }
+        
+        .benefits-grid {
+            display grid;
+            grid-template-columns repeat(auto-fit, minmax(350px, 1fr));
+            gap 30px;
+            margin-top 40px;
+        }
+        
+        .benefit-card {
+            background white;
+            border-radius 12px;
+            padding 30px;
+            box-shadow 0 5px 20px rgba(14, 77, 146, 0.1);
+            transition transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .benefit-cardhover {
+            transform translateY(-5px);
+            box-shadow 0 15px 40px rgba(14, 77, 146, 0.15);
+        }
+        
+        .benefit-title {
+            font-size 1.5rem;
+            font-weight 700;
+            color #0e4d92;
+            margin-bottom 15px;
+        }
+        
+        .benefit-description {
+            color #475569;
+            margin-bottom 20px;
+        }
+        
+        .benefit-features {
+            list-style none;
+        }
+        
+        .benefit-features li {
+            margin-bottom 10px;
+            display flex;
+            align-items flex-start;
+        }
+        
+        .benefit-features libefore {
+            content •;
+            color #e7b10a;
+            font-weight bold;
+            margin-right 10px;
+        }
+        
+         Global Recognition Section 
+        .recognition-section {
+            padding 80px 0;
+            background white;
+        }
+        
+        .recognition-grid {
+            display grid;
+            grid-template-columns repeat(auto-fit, minmax(300px, 1fr));
+            gap 30px;
+            margin-top 40px;
+        }
+        
+        .recognition-card {
+            background #f8fafc;
+            border-radius 12px;
+            padding 30px;
+            box-shadow 0 5px 20px rgba(14, 77, 146, 0.1);
+            text-align center;
+            transition transform 0.3s ease;
+        }
+        
+        .recognition-cardhover {
+            transform translateY(-5px);
+        }
+        
+        .recognition-rank {
+            font-size 2.5rem;
+            font-weight 800;
+            color #e7b10a;
+            margin-bottom 15px;
+        }
+        
+        .recognition-title {
+            font-size 1.2rem;
+            color #0e4d92;
+            margin-bottom 10px;
+            font-weight 600;
+        }
+        
+        .recognition-details {
+            color #475569;
+            margin-bottom 15px;
+        }
+        
+        .recognition-source {
+            font-size 0.9rem;
+            color #64748b;
+            font-style italic;
+        }
+        
+         Strategy Section 
+        .strategy-section {
+            padding 80px 0;
+            background linear-gradient(135deg, #f0f7ff 0%, #e0efff 100%);
+        }
+        
+        .strategy-container {
+            display grid;
+            grid-template-columns 1fr 1fr;
+            gap 40px;
+            margin-top 40px;
+        }
+        
+        .strategy-content {
+            display flex;
+            flex-direction column;
+            justify-content center;
+        }
+        
+        .strategy-features {
+            list-style none;
+            margin 20px 0;
+        }
+        
+        .strategy-features li {
+            margin-bottom 15px;
+            display flex;
+            align-items flex-start;
+        }
+        
+        .strategy-features libefore {
+            content ✓;
+            color #e7b10a;
+            font-weight bold;
+            margin-right 10px;
+            background #fef3c7;
+            width 24px;
+            height 24px;
+            border-radius 50%;
+            display flex;
+            align-items center;
+            justify-content center;
+        }
+        
+        .strategy-form {
+            background white;
+            border-radius 12px;
+            padding 30px;
+            box-shadow 0 5px 20px rgba(14, 77, 146, 0.1);
+        }
+        
+        .form-group {
+            margin-bottom 20px;
+        }
+        
+        .form-label {
+            display block;
+            margin-bottom 8px;
+            font-weight 600;
+            color #374151;
+        }
+        
+        .form-input, .form-select, .form-textarea {
+            width 100%;
+            padding 12px 15px;
+            border 1px solid #d1d5db;
+            border-radius 6px;
+            font-size 1rem;
+            transition border-color 0.3s;
+        }
+        
+        .form-inputfocus, .form-selectfocus, .form-textareafocus {
+            outline none;
+            border-color #0e4d92;
+            box-shadow 0 0 0 3px rgba(14, 77, 146, 0.1);
+        }
+        
+        .form-textarea {
+            min-height 120px;
+            resize vertical;
+        }
+        
+        .submit-btn {
+            display block;
+            width 100%;
+            padding 15px;
+            background #0e4d92;
+            color white;
+            border none;
+            border-radius 6px;
+            font-size 1.1rem;
+            font-weight 600;
+            cursor pointer;
+            transition background 0.3s;
+        }
+        
+        .submit-btnhover {
+            background #0a3a6e;
+        }
+        
+         Footer 
+        footer {
+            background linear-gradient(135deg, #0e4d92 0%, #0b132b 100%);
+            color white;
+            padding 60px 0 30px;
+        }
+        
+        .footer-content {
+            display grid;
+            grid-template-columns repeat(auto-fit, minmax(250px, 1fr));
+            gap 40px;
+            margin-bottom 40px;
+        }
+        
+        .footer-column h3 {
+            font-size 1.3rem;
+            margin-bottom 20px;
+            position relative;
+            padding-bottom 10px;
+        }
+        
+        .footer-column h3after {
+            content '';
+            position absolute;
+            bottom 0;
+            left 0;
+            width 40px;
+            height 3px;
+            background #e7b10a;
+        }
+        
+        .footer-links {
+            list-style none;
+        }
+        
+        .footer-links li {
+            margin-bottom 12px;
+        }
+        
+        .footer-links a {
+            color #e2e8f0;
+            text-decoration none;
+            transition color 0.3s;
+        }
+        
+        .footer-links ahover {
+            color white;
+        }
+        
+        .footer-contact {
+            list-style none;
+        }
+        
+        .footer-contact li {
+            margin-bottom 15px;
+            display flex;
+            align-items flex-start;
+        }
+        
+        .footer-contact i {
+            margin-right 10px;
+            color #e7b10a;
+        }
+        
+        .social-links {
+            display flex;
+            gap 15px;
+            margin-top 20px;
+        }
+        
+        .social-links a {
+            display flex;
+            align-items center;
+            justify-content center;
+            width 40px;
+            height 40px;
+            background rgba(255, 255, 255, 0.1);
+            border-radius 50%;
+            color white;
+            transition background 0.3s;
+        }
+        
+        .social-links ahover {
+            background #e7b10a;
+        }
+        
+        .footer-bottom {
+            text-align center;
+            padding-top 30px;
+            border-top 1px solid rgba(255, 255, 255, 0.1);
+            font-size 0.9rem;
+            color #cbd5e1;
+        }
+        
+        @media (max-width 968px) {
+            .carousel-container, .strategy-container {
+                grid-template-columns 1fr;
+            }
+            
+            .hero h1 {
+                font-size 2.5rem;
+            }
+            
+            .hero p {
+                font-size 1.1rem;
+            }
+            
+            .nav {
+                flex-direction column;
+                gap 15px;
+            }
+            
+            nav ul {
+                gap 15px;
+                flex-wrap wrap;
+                justify-content center;
+            }
+            
+            .benefits-grid, .recognition-grid {
+                grid-template-columns 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns 1fr;
+            }
+        }
+    style
+head
+body
+    !-- Events Ribbon --
+    div class=events-ribbon
+        div class=ribbon-content
+            spanspan class=ribbon-dotspanSummer Intern Ceremony — 7 Sepspan
+            spanspan class=ribbon-dotspanAI Everything — 9 Sepspan
+            spanspan class=ribbon-dotspanITIDA Employment Fair — 17 Sepspan
+            spanspan class=ribbon-dotspanDevOpsDays Cairo 2025 — 27 Sepspan
+            spanspan class=ribbon-dotspanTechne Summit — 29–30 Sepspan
+            spanspan class=ribbon-dotspanGSA Offshoring Award — Octspan
+            spanspan class=ribbon-dotspanGITEX Global, Dubai — 13–17 Octspan
+            spanspan class=ribbon-dotspanITIDA Employment Fair — 29 Octspan
+            spanspan class=ribbon-dotspanMoUs Ceremony — 91011 Novspan
+            spanspan class=ribbon-dotspanWeb Summit Lisbon — 10–13 Novspan
+            spanspan class=ribbon-dotspanCairo ICT — 16–19 Novspan
+            spanspan class=ribbon-dotspanCall & Contact Center Expo — 19–20 Novspan
+            spanspan class=ribbon-dotspanSSON MENA — 8–11 Decspan
+        div
+    div
+
+    !-- Header --
+    header
+        div class=container
+            div class=nav
+                a href=# class=logo
+                    img src=httpsupload.wikimedia.orgwikipediacommonsthumb66eITIDA_logo.png240px-ITIDA_logo.png alt=ITIDA Logo
+                    spanION Egyptspan
+                a
+                nav
+                    ul
+                        lia href=#why-egyptWhy Egyptali
+                        lia href=#recognitionRecognitionali
+                        lia href=#strategyStrategyali
+                        lia href=#contactContactali
+                    ul
+                nav
+                a href=#strategy class=ctaPlan Your Strategya
+            div
+        div
+    header
+
+    !-- Hero Section --
+    section class=hero
+        div class=container
+            h1Certainty. Scale. Value.h1
+            pEgypt delivers the strategic operating environment global leaders trust for their most critical capabilities.p
+        div
+    section
+
+    !-- Video Carousel Section --
+    section class=video-carousel-section
+        div class=container
+            div class=carousel-container
+                div class=video-player
+                    iframe id=mainVideo src=httpswww.youtube.comembedwnKpm99tHjw title=Egypt Outsourcing Success Story allowfullscreeniframe
+                div
+                
+                div class=carousel-content
+                    h3 id=videoTitleEgypt The World's Fastest-Growing Outsourcing Destinationh3
+                    p id=videoDescriptionDiscover how Egypt delivers 70% cost savings with enterprise-grade quality. Learn from Microsoft, Valeo, and Vodafone about their success with Egyptian talent and why Egypt is ranked the #1 outsourcing destination in Africa.p
+                    
+                    div class=carousel-ctas
+                        a href=# class=carousel-btn
+                            i class=fas fa-downloadi Download Egypt Report
+                        a
+                        a href=# class=carousel-btn outline
+                            i class=fas fa-calendari Book Consultation
+                        a
+                    div
+                div
+            div
+            
+            div class=carousel-controls
+                button class=control-btn prev-btn
+                    i class=fas fa-chevron-lefti
+                button
+                button class=control-btn next-btn
+                    i class=fas fa-chevron-righti
+                button
+            div
+            
+            div class=carousel-indicators
+                div class=indicator active data-video=wnKpm99tHjw data-title=Egypt The World's Fastest-Growing Outsourcing Destination data-desc=Discover how Egypt delivers 70% cost savings with enterprise-grade quality. Learn from Microsoft, Valeo, and Vodafone about their success with Egyptian talent and why Egypt is ranked the #1 outsourcing destination in Africa.div
+                div class=indicator data-video=OeAo9koFKFc data-title=Multilingual Business Process Services at 60% Savings data-desc=Egypt's unique combination of multilingual talent and cost efficiency makes it the ideal destination for customer experience, F&A, and back-office operations. With support for Arabic, English, French, German, and Spanish.div
+                div class=indicator data-video=VCBXH3Jfkd0 data-title=Engineering R&D Excellence in Egypt data-desc=Establish your engineering center of excellence in Egypt with specialized talent for cutting-edge R&D across automotive software, semiconductor design, and embedded systems. Egypt's engineering talent pool has contributed to 100+ patents.div
+            div
+        div
+    section
+
+    !-- Why Egypt Section --
+    section class=why-egypt id=why-egypt
+        div class=container
+            div class=section-header
+                h2 class=section-titleWhy Egypt for Your Outsourcing Needsh2
+                p class=section-subtitleDiscover the unique advantages that make Egypt the ideal destination for your global capability centerp
+            div
+            
+            div class=benefits-grid
+                !-- Card 1 --
+                div class=benefit-card
+                    h3 class=benefit-titleDeep Talent & Exponential Valueh3
+                    p class=benefit-descriptionFuel your innovation with one of the world's largest youth populations and a thriving tech graduate ecosystem, offering exceptional value without compromising on quality.p
+                    ul class=benefit-features
+                        li762,000 university graduates annuallyli
+                        liInvestment goes 70% further, accelerating R&D cyclesli
+                    ul
+                div
+                
+                !-- Card 2 --
+                div class=benefit-card
+                    h3 class=benefit-titleVisionary Government & Thriving Industryh3
+                    p class=benefit-descriptionPartner with a government that co-invests in your success through upskilling, R&D grants, and a thriving cluster of global innovators already building the future here.p
+                    ul class=benefit-features
+                        liHome to global R&D centers for Siemens, Valeo, Brightskiesli
+                        liCo-funded training and Innovate Egypt grantsli
+                    ul
+                div
+                
+                !-- Card 3 --
+                div class=benefit-card
+                    h3 class=benefit-titleGlobal Connectivity & Infrastructureh3
+                    p class=benefit-descriptionIdeas flow freely here. Egypt's strategic location and world-class digital infrastructure ensure your team is connected to global markets and collaborators in real-time.p
+                    ul class=benefit-features
+                        liA digital bridge connecting Europe, Africa, and the Middle Eastli
+                        li13 submarine cables ensure resilient, high-speed connectivityli
+                    ul
+                div
+            div
+        div
+    section
+
+    !-- Global Recognition Section --
+    section class=recognition-section id=recognition
+        div class=container
+            div class=section-header
+                h2 class=section-titleEgypt's Global Recognitionh2
+                p class=section-subtitleInternational organizations consistently rank Egypt as a top destination for outsourcing and technology servicesp
+            div
+            
+            div class=recognition-grid
+                div class=recognition-card
+                    div class=recognition-rank#23  #1div
+                    h3 class=recognition-titleGlobal Services Location Indexh3
+                    p class=recognition-detailsTop global outsourcing destination and leader in Africap
+                    p class=recognition-sourceAT Kearney, 2023p
+                div
+                
+                div class=recognition-card
+                    div class=recognition-rankPrimarydiv
+                    h3 class=recognition-titleEMEA Location for IT & BPOh3
+                    p class=recognition-detailsPreferred destination for European, Middle Eastern and African operationsp
+                    p class=recognition-sourceGartner, since 2019p
+                div
+                
+                div class=recognition-card
+                    div class=recognition-rank3rddiv
+                    h3 class=recognition-titleOffshore BPO Confidence Indexh3
+                    p class=recognition-detailsHigh confidence rating for business process outsourcingp
+                    p class=recognition-sourceRyan Strategic Advisory, 2023p
+                div
+                
+                div class=recognition-card
+                    div class=recognition-rank#2  #5div
+                    h3 class=recognition-titleGlobal IT Outsourcing Rankingsh3
+                    p class=recognition-detailsTechnical support and general IT outsourcing excellencep
+                    p class=recognition-sourceGBS Worldp
+                div
+                
+                div class=recognition-card
+                    div class=recognition-rank+42div
+                    h3 class=recognition-titleGovTech Maturity Improvementh3
+                    p class=recognition-detailsMost improved in digital government servicesp
+                    p class=recognition-sourceIMF, 2022p
+                div
+                
+                div class=recognition-card
+                    div class=recognition-rank#1div
+                    h3 class=recognition-titleAfrica Fixed Broadband Speedh3
+                    p class=recognition-detailsLeading internet infrastructure on the continentp
+                    p class=recognition-sourceOOKLA, 2022p
+                div
+            div
+        div
+    section
+
+    !-- Strategy Section --
+    section class=strategy-section id=strategy
+        div class=container
+            div class=section-header
+                h2 class=section-titlePlan Your Egypt Outsourcing Strategyh2
+                p class=section-subtitleLeverage Egypt's unique advantages with tailored support from ITIDA for establishing your global capability centerp
+            div
+            
+            div class=strategy-container
+                div class=strategy-content
+                    h3Why Global Leaders Choose Egypth3
+                    pEgypt delivers the optimal blend of deep tech talent, significant cost advantage, and a stable, pro-business government. Build your global capability center with confidence.p
+                    
+                    ul class=strategy-features
+                        liCustomized ROI analysis for your operationli
+                        liDirect access to our investment facilitation teamli
+                        liCurated introductions to legal and recruitment partnersli
+                        liSite selection and tech park toursli
+                        liDedicated account management and aftercareli
+                    ul
+                    
+                    pGet a tailored location & cost-to-serve model + talent pipeline plan in 5 business days.p
+                div
+                
+                div class=strategy-form
+                    h3Request Your Custom Egypt Strategyh3
+                    form id=strategyForm
+                        div class=form-group
+                            label class=form-labelFull Name label
+                            input type=text class=form-input required placeholder=Your full name
+                        div
+                        
+                        div class=form-group
+                            label class=form-labelWork Email label
+                            input type=email class=form-input required placeholder=your.email@company.com
+                        div
+                        
+                        div class=form-group
+                            label class=form-labelCompany label
+                            input type=text class=form-input required placeholder=Your company name
+                        div
+                        
+                        div class=form-group
+                            label class=form-labelJob Titlelabel
+                            input type=text class=form-input placeholder=Your position
+                        div
+                        
+                        div class=form-group
+                            label class=form-labelCountrylabel
+                            select class=form-select
+                                optionSelect your countryoption
+                                optionUnited Statesoption
+                                optionUnited Kingdomoption
+                                optionGermanyoption
+                                optionFranceoption
+                                optionOtheroption
+                            select
+                        div
+                        
+                        div class=form-group
+                            label class=form-labelArea of Interest label
+                            select class=form-select required
+                                option value=Select your focus areaoption
+                                optionITS (IT Services)option
+                                optionBPS (Business Process Services)option
+                                optionER&D (Engineering R&D)option
+                            select
+                        div
+                        
+                        div class=form-group
+                            label class=form-labelWhat do you want to build in Egypt label
+                            textarea class=form-textarea required placeholder=e.g., 150-seat multilingual CX center, 40-engineer embedded systems team, cloud CoE...textarea
+                        div
+                        
+                        button type=submit class=submit-btnRequest My Custom Planbutton
+                    form
+                div
+            div
+        div
+    section
+
+    !-- Footer --
+    footer id=contact
+        div class=container
+            div class=footer-content
+                div class=footer-column
+                    h3About ION Egypth3
+                    pION Egypt bridges the country's deep heritage with its modern leadership in tech, engineering, and business services, delivering not only cost efficiency but resilient, multilingual, future-ready teams for enterprises worldwide.p
+                    div class=social-links
+                        a href=#i class=fab fa-linkedin-inia
+                        a href=#i class=fab fa-twitteria
+                        a href=#i class=fab fa-youtubeia
+                        a href=#i class=fab fa-facebook-fia
+                    div
+                div
+                
+                div class=footer-column
+                    h3Quick Linksh3
+                    ul class=footer-links
+                        lia href=#why-egyptWhy Egyptali
+                        lia href=#recognitionGlobal Recognitionali
+                        lia href=#strategyPlan Your Strategyali
+                        lia href=#eventsEvents Calendarali
+                        lia href=#success-storiesSuccess Storiesali
+                        lia href=#sectorsService Sectorsali
+                    ul
+                div
+                
+                div class=footer-column
+                    h3Our Servicesh3
+                    ul class=footer-links
+                        lia href=#itsIT Services (ITS)ali
+                        lia href=#bpsBusiness Process Services (BPS)ali
+                        lia href=#erndEngineering R&D (ER&D)ali
+                        lia href=#talentTalent Acquisitionali
+                        lia href=#trainingTrain-to-Hire Programali
+                        lia href=#setupCompany Setup Supportali
+                    ul
+                div
+                
+                div class=footer-column
+                    h3Contact Ush3
+                    ul class=footer-contact
+                        li
+                            i class=fas fa-map-marker-alti
+                            spanITIDA HQ, Smart Village, Cairo-Alexandria Desert Road, Giza, Egyptspan
+                        li
+                        li
+                            i class=fas fa-phone-alti
+                            span+20 2 3534 0000span
+                        li
+                        li
+                            i class=fas fa-envelopei
+                            spaninvest@itida.gov.egspan
+                        li
+                        li
+                            i class=fas fa-clocki
+                            spanSunday - Thursday 800 AM - 400 PMspan
+                        li
+                    ul
+                div
+            div
+            
+            div class=footer-bottom
+                p&copy; 2023 ION Egypt by ITIDA. All rights reserved.  a href=# style=color #e7b10a;Privacy Policya  a href=# style=color #e7b10a;Terms of Serviceap
+            div
+        div
+    footer
+
+    script
+         Video Carousel functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const mainVideo = document.getElementById('mainVideo');
+            const videoTitle = document.getElementById('videoTitle');
+            const videoDescription = document.getElementById('videoDescription');
+            const indicators = document.querySelectorAll('.indicator');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            
+            let currentVideo = 0;
+            
+             Function to show a specific video
+            function showVideo(index) {
+                 Update indicators
+                indicators.forEach(indicator = indicator.classList.remove('active'));
+                indicators[index].classList.add('active');
+                
+                 Get video data from indicator
+                const videoId = indicators[index].getAttribute('data-video');
+                const title = indicators[index].getAttribute('data-title');
+                const description = indicators[index].getAttribute('data-desc');
+                
+                 Update video
+                mainVideo.src = `httpswww.youtube.comembed${videoId}`;
+                
+                 Update content with fade effect
+                videoTitle.style.opacity = 0;
+                videoDescription.style.opacity = 0;
+                
+                setTimeout(() = {
+                    videoTitle.textContent = title;
+                    videoDescription.text
